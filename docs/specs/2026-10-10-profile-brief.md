@@ -52,4 +52,4 @@ Public repository creation, push, and merge await explicit authorization.
 Changing profile photo/bio/pins; standalone portfolio site; private source links; counters/trophies; invented community or contribution claims.
 
 ## Refs
-https://app.vitrinka.ai/w/adf/brainstorms/lefteq-profile-design-20261010
+Private vitrinka design board `lefteq-profile-design-20261010` (not linked: the profile links public destinations only).

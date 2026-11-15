@@ -28,4 +28,4 @@ Build LEFTEQ's personal GitHub profile README as a developer playground, inspire
 Public GitHub repository creation, push, and merge need explicit publication authorization after local verification.
 
 ## Reference
-https://app.vitrinka.ai/w/adf/brainstorms/lefteq-profile-design-20261010
+Private vitrinka design board `lefteq-profile-design-20261010` (not linked: the profile links public destinations only).
